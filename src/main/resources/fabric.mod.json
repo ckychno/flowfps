@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "flowfps",
+  "version": "1.0.0",
+  "name": "FlowFPS",
+  "description": "Лимит частиц, отсечение дальних объектов, экономия ресурсов в фоне",
+  "environment": "client",
+  "entrypoints": { "modmenu": ["dev.flowfps.ModMenuHook"] },
+  "mixins": ["flowfps.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21" }
+}
